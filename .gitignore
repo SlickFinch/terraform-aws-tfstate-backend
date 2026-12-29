@@ -27,7 +27,6 @@ override.tf.json
 terraform.rc
 
 # Local testing and examples
-examples/
 test/
 localstack/
 *.local.*
@@ -47,3 +46,7 @@ localstack/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# tofu test leftovers
+errored_test.tfstate
+.terraform.lock.hcl
