@@ -136,6 +136,7 @@ data "aws_iam_policy_document" "bucket_policy" {
 resource "aws_s3_bucket" "default" {
   count = local.bucket_enabled ? 1 : 0
 
+  # tflint-ignore: aws_s3_bucket_name
   bucket        = substr(local.bucket_name, 0, 63)
   force_destroy = var.force_destroy
 
